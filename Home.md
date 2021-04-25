@@ -13,9 +13,9 @@
 
 #### Acesso aos exercícios: 
 
-- [Exercício 01](https://github.com/MagdielCS/trabalho_STR/tree/main/Lab03-STR/Exe_01)
-- [Exercício 02](https://github.com/MagdielCS/trabalho_STR/tree/main/Lab03-STR/Exe_02)
-- [Exercicio 03](https://github.com/MagdielCS/trabalho_STR/tree/main/Lab03-STR/Exe_03)
+- [Exercício 01](https://github.com/MagdielCS/trabalho_STR/wiki/Exerc%C3%ADcio-01:-BLINK)
+- [Exercício 02](https://github.com/MagdielCS/trabalho_STR/wiki/Exerc%C3%ADcio-02:-DIGITALREADSERIAL)
+- [Exercicio 03](https://github.com/MagdielCS/trabalho_STR/wiki/Exerc%C3%ADcio-03:-Sem%C3%A1foros)
 
 ## Laboratório - Sensores e Atuadores (Lab04)
 ### -  Objetivos 
