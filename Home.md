@@ -24,5 +24,5 @@
 
 #### Acesso aos exercícios: 
 
-- [Exercício Parte 01](https://github.com/MagdielCS/trabalho_STR/tree/main/Lab04-STR/Parte_1)
-- [Exercício Parte 02](https://github.com/MagdielCS/trabalho_STR/tree/main/Lab04-STR/Parte_2)
+- [Exercício Parte 01](https://github.com/MagdielCS/trabalho_STR/wiki/Exerc%C3%ADcio:-SENSORES-Parte-01)
+- [Exercício Parte 02](https://github.com/MagdielCS/trabalho_STR/wiki/Exerc%C3%ADcio:-SENSORES-Parte-02)
