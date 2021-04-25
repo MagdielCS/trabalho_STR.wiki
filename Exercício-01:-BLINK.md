@@ -33,4 +33,4 @@ void loop()
 }
 ````
 
-[Voltar ao inicio](https://github.com/MagdielCS/trabalho_STR)
+[Voltar ao inicio](https://github.com/MagdielCS/trabalho_STR/wiki)
